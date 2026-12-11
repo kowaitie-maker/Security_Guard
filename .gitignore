@@ -1,0 +1,6 @@
+# build output and local work
+out/
+video/
+.claude/
+*.user
+*.suo
